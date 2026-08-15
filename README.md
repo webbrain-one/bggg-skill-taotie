@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # 饕餮.skill
@@ -87,6 +89,8 @@ git clone https://github.com/binggandata/bggg-skill-taotie ~/.claude/skills/bggg
 ```bash
 git clone https://github.com/binggandata/bggg-skill-taotie ~/.openclaw/workspace/skills/bggg-skill-taotie
 ```
+
+> 安装后重启 OpenClaw session 即可使用。
 
 > 详细说明见 [INSTALL.md](INSTALL.md)
 
